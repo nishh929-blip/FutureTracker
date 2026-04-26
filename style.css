@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Progress Bar */
+.progress {
+    height: 6px;
+    background: #333;
+}
+
+#progressBar {
+    height: 6px;
+    width: 0%;
+    background: #00ffcc;
+    transition: 0.4s;
+}
+
+/* Container */
+.container {
+    width: 320px;
+    margin: 60px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Inputs */
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Button */
+button {
+    width: 90%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Loader */
+.loader {
+    border: 5px solid #444;
+    border-top: 5px solid #00ffcc;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: auto;
+    animation: spin 1s linear infinite;
+}
+#profileData {
+    background: rgba(255,255,255,0.2);
+    padding: 10px;
+    border-radius: 8px;
+}
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+/* List */
+li {
+    background: rgba(255,255,255,0.2);
+    margin: 5px;
+    padding: 8px;
+    border-radius: 6px;
+}

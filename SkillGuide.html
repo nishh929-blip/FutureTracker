@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkillGuide</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- Header -->
+<header>
+    <h1>SkillGuide 🚀</h1>
+</header>
+<h3>Student Profile</h3>
+<p id="profileData"></p>
+<!-- Progress Bar -->
+<div class="progress">
+    <div id="progressBar"></div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="container">
+    <p>AI Based Career Planner 🤖</p>
+    <button onclick="goTo('auth',20)">Get Started</button>
+</div>
+
+<!-- AUTH -->
+<div id="auth" class="container hidden">
+    <h2>Login</h2>
+    <input type="text" placeholder="Email" id="email">
+    <input type="password" placeholder="Password" id="password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- PROFILE -->
+<div id="profile" class="container hidden">
+    <h2>Academic Details</h2>
+    <input type="number" placeholder="10th %" id="tenth">
+    <input type="number" placeholder="12th %" id="twelfth">
+    <input type="number" placeholder="CGPA (Optional)" id="cgpa">
+    <button onclick="nextPage()">Next</button>
+</div>
+<!-- PERSONAL DETAILS -->
+<div id="personal" class="container hidden">
+    <h2>Personal Details</h2>
+    <input type="text" placeholder="Full Name" id="name">
+    <input type="number" placeholder="Age" id="age">
+    <input type="text" placeholder="College Name" id="college">
+    <button onclick="savePersonal()">Next</button>
+</div>
+<!-- INTEREST -->
+<div id="interest" class="container hidden">
+    <h2>Select Domain</h2>
+    <select id="domain">
+        <option>Web Development</option>
+        <option>AI / ML</option>
+        <option>Cybersecurity</option>
+        <option>App Development</option>
+        <option>Data Science</option>
+    </select>
+    <button onclick="analyze()">Analyze</button>
+</div>
+
+<!-- LOADING -->
+<div id="loading" class="container hidden">
+    <h2>Analyzing... 🤖</h2>
+    <div class="loader"></div>
+</div>
+
+<!-- RESULT -->
+<div id="result" class="container hidden">
+    <h2>Your Result</h2>
+    <p id="analysisText"></p>
+
+    <h3>Roadmap</h3>
+    <ul id="roadmap"></ul>
+
+    <button onclick="restart()">Restart</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
